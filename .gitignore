@@ -1,0 +1,14 @@
+# Build artifacts
+bin/
+obj/
+
+# Database files
+*.db
+
+# Visual Studio / VSCode files
+.vs/
+.vscode/
+
+# User-specific files
+*.user
+*.suo
